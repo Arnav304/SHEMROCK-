@@ -1,0 +1,1 @@
+{"name":"shemrock","private":true,"scripts":{"start":"node server.mjs","build":"node build.cjs"},"engines":{"node":">=24.2"}}
